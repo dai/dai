@@ -4,7 +4,6 @@
 
 Pull requests:
 
-- <a href="https://github.com/dai/VinaNihon/pull/2">#2</a>: Streamline translation flow and enable preview deployment
 - <a href="https://github.com/dai/o-sumo/pull/327">#327</a>: chore: automated news feed updates
 
 
