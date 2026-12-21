@@ -2,9 +2,6 @@
 
 <img src="koi/koi.gif" width="256" alt="My koi" />
 
-<!-- koi-line:start -->
-<!-- koi-line:end -->
-
 
 ## badges 
 
